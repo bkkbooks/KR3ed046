@@ -1,0 +1,626 @@
+canonical_identifier: bkk:krp/KR3ed046/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ed046/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 醫方選要
+  identifiers:
+    krp: KR3ed046
+  tags:
+    kr-categories: KR3ed
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ed046.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ed046_000-jc.yaml, hash: 'sha256:b94f3e20b8b56e605e1b8367f77d20a21a151c7e73ac6a9dc8cd8d5e4c2b46bf'}
+  - {seq: 1, filename: KR3ed046_001-jc.yaml, hash: 'sha256:6f20342b33d567314dbfe5239762d54dc89ab32cefbca5bc0cbbf3a81017ac20'}
+  - {seq: 2, filename: KR3ed046_002-jc.yaml, hash: 'sha256:db12bda0b7f258081f37fe4847f3660119633dea688e91ecce3b9541402f49cd'}
+  - {seq: 3, filename: KR3ed046_003-jc.yaml, hash: 'sha256:8e3447c91c0278d1222ade090988a46388cff9f62896055c54108382c07a0235'}
+  - {seq: 4, filename: KR3ed046_004-jc.yaml, hash: 'sha256:f8a261acbcb383faa690ce6be0eee34dab20b687e5793ed6df204227676d6be6'}
+  - {seq: 5, filename: KR3ed046_005-jc.yaml, hash: 'sha256:46e9738ec6a2052b27adfe497c7a75d4feb5715ad526b2eaf486ca25ff51e60e'}
+  - {seq: 6, filename: KR3ed046_006-jc.yaml, hash: 'sha256:0dda82c01ef05280b6f8680784adef62067074aac8c46cdd039600a063d19bc1'}
+  - {seq: 7, filename: KR3ed046_007-jc.yaml, hash: 'sha256:a6c80bb08619de0e06176cf4698352ba1d08989a3eba8382552b13ae4ad328a1'}
+  - {seq: 8, filename: KR3ed046_008-jc.yaml, hash: 'sha256:5e241f423a1096c450eb54d03195b8887df80f438928efd389bba9b81732c19d'}
+  - {seq: 9, filename: KR3ed046_009-jc.yaml, hash: 'sha256:aaa8de19561390515ab9a599c891bd1c36c4a9f7315b206833bdfe5e84843cac'}
+  - {seq: 10, filename: KR3ed046_010-jc.yaml, hash: 'sha256:5b518af4d21166d6bab1cf277aff874abe50b20eb7a2cb60d4377de983d3392a'}
+  - {seq: 0, filename: KR3ed046_000-jc.yaml, hash: 'sha256:68bc481242952ec25981b1e8fb3f1a522fb9762cc65f4c0ea4766264d005ceed'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ed046_000-jc.markers.yaml, hash: 'sha256:4aceb59542319ba6f2db640429426ea243d3bfd45a0db4d43ee639418dec3ca4'}
+  - {seq: 1, role: markers, filename: assets/KR3ed046_001-jc.markers.yaml, hash: 'sha256:53692622542894270c66d25efceb6c4447988a7f51fd8433799cc838f46131e6'}
+  - {seq: 2, role: markers, filename: assets/KR3ed046_002-jc.markers.yaml, hash: 'sha256:fad9b6da25049694206f3c1a05e68a04e3e692fe5bc53167be388ac53d67ed86'}
+  - {seq: 3, role: markers, filename: assets/KR3ed046_003-jc.markers.yaml, hash: 'sha256:ca7ac4c609cc790d5322dd081a4d33871edb001a74e7fd46639521459095fca2'}
+  - {seq: 4, role: markers, filename: assets/KR3ed046_004-jc.markers.yaml, hash: 'sha256:6b5239e84800a26933fd63c919afa49a270b0e4d176ac4de7787c9edb93f9456'}
+  - {seq: 5, role: markers, filename: assets/KR3ed046_005-jc.markers.yaml, hash: 'sha256:b0c86afb900f882f415f1d50ab6a5b43b7287578b6b101b95782dc811f89d895'}
+  - {seq: 6, role: markers, filename: assets/KR3ed046_006-jc.markers.yaml, hash: 'sha256:975d68f78bc36681ba8f89b0d6db31cc1734435b39e719012e3bcde62cbdfdfe'}
+  - {seq: 7, role: markers, filename: assets/KR3ed046_007-jc.markers.yaml, hash: 'sha256:eafcf13048613af576b913c0641011bf174d9352ecd74ff20e82411eb95cefcd'}
+  - {seq: 8, role: markers, filename: assets/KR3ed046_008-jc.markers.yaml, hash: 'sha256:7caa1b170c930aff058e658b53341ac0c3355568f9b1b6317d3a73a9f2954590'}
+  - {seq: 9, role: markers, filename: assets/KR3ed046_009-jc.markers.yaml, hash: 'sha256:c6eab1c3d9ba73ccfcb5821150eb247b92cdf401fca5e3e23082b50cb7bbb601'}
+  - {seq: 10, role: markers, filename: assets/KR3ed046_010-jc.markers.yaml, hash: 'sha256:987a0530559e7f9672664b661e589c231189ef3a26d93611f3a6c57cf75dbf83'}
+  - {seq: 0, role: markers, filename: assets/KR3ed046_000-jc.markers.yaml, hash: 'sha256:4aceb59542319ba6f2db640429426ea243d3bfd45a0db4d43ee639418dec3ca4'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ed046_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 587
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ed046_jc_000-d3.h1s1
+    span:
+    - front
+    - 587
+    - 1109
+  label: 自序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ed046_jc_001-d4.h1s1
+    span:
+    - body
+    - 0
+    - 12618
+  label: 卷之一
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ed046_jc_001-d4d2
+    span:
+    - body
+    - 3
+    - 7964
+  label: 諸風門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed046_jc_001-d4d3
+    span:
+    - body
+    - 7964
+    - 9327
+  label: 諸寒門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed046_jc_001-d4d4
+    span:
+    - body
+    - 9327
+    - 11328
+  label: 中暑門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed046_jc_001-d4d5
+    span:
+    - body
+    - 11328
+    - 12618
+  label: 中濕門
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ed046_jc_002-d5.h1s1
+    span:
+    - body
+    - 0
+    - 13215
+  label: 卷之二
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ed046_jc_002-d5d2
+    span:
+    - body
+    - 3
+    - 4374
+  label: 傷寒門
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ed046_jc_002-d5d3
+    span:
+    - body
+    - 4374
+    - 6294
+  label: 瘧疾門
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ed046_jc_002-d5d4
+    span:
+    - body
+    - 6294
+    - 8993
+  label: 諸痢門
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ed046_jc_002-d5d5
+    span:
+    - body
+    - 8993
+    - 10935
+  label: 泄瀉門
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ed046_jc_002-d5d6
+    span:
+    - body
+    - 10935
+    - 13215
+  label: 霍亂門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed046_jc_003-d6.h1s1
+    span:
+    - body
+    - 0
+    - 13630
+  label: 卷之三
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ed046_jc_003-d6d2
+    span:
+    - body
+    - 3
+    - 1652
+  label: 嘔吐門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed046_jc_003-d6d3
+    span:
+    - body
+    - 1652
+    - 2570
+  label: 秘結門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed046_jc_003-d6d4
+    span:
+    - body
+    - 2570
+    - 5590
+  label: 咳嗽門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed046_jc_003-d6d5
+    span:
+    - body
+    - 5590
+    - 8068
+  label: 癆瘵門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed046_jc_003-d6d6
+    span:
+    - body
+    - 8068
+    - 13630
+  label: 諸虛門
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ed046_jc_004-d7.h1s1
+    span:
+    - body
+    - 0
+    - 14004
+  label: 卷之四
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ed046_jc_004-d7d2
+    span:
+    - body
+    - 3
+    - 4473
+  label: 脾胃門
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ed046_jc_004-d7d3
+    span:
+    - body
+    - 4473
+    - 8008
+  label: 諸氣門
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ed046_jc_004-d7d4
+    span:
+    - body
+    - 8008
+    - 10935
+  label: 積聚門
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ed046_jc_004-d7d5
+    span:
+    - body
+    - 10935
+    - 14004
+  label: 水腫脹滿門
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ed046_jc_005-d8.h1s1
+    span:
+    - body
+    - 0
+    - 12350
+  label: 卷之五
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3ed046_jc_005-d8d2
+    span:
+    - body
+    - 3
+    - 1843
+  label: 心腹痛門
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ed046_jc_005-d8d3
+    span:
+    - body
+    - 1843
+    - 4990
+  label: 翻胃膈噎門
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ed046_jc_005-d8d4
+    span:
+    - body
+    - 4990
+    - 5934
+  label: 咳逆門
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ed046_jc_005-d8d5
+    span:
+    - body
+    - 5934
+    - 9478
+  label: 頭痛門
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ed046_jc_005-d8.d5d116
+    span:
+    - body
+    - 7542
+    - 9478
+  label: 眩暈門
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ed046_jc_005-d8d6
+    span:
+    - body
+    - 9478
+    - 12350
+  label: 腰脅痛門
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ed046_jc_006-d9.h1s1
+    span:
+    - body
+    - 0
+    - 12467
+  label: 卷之六
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3ed046_jc_006-d9d2
+    span:
+    - body
+    - 3
+    - 3181
+  label: 痰飲門
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ed046_jc_006-d9d3
+    span:
+    - body
+    - 3181
+    - 5154
+  label: 喘門
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ed046_jc_006-d9d4
+    span:
+    - body
+    - 5154
+    - 8117
+  label: 消渴門
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ed046_jc_006-d9d5
+    span:
+    - body
+    - 8117
+    - 10310
+  label: 遺精白濁門
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ed046_jc_006-d9d6
+    span:
+    - body
+    - 10310
+    - 12467
+  label: 諸淋門
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ed046_jc_007-d10.h1s1
+    span:
+    - body
+    - 0
+    - 12942
+  label: 卷之七
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR3ed046_jc_007-d10d2
+    span:
+    - body
+    - 3
+    - 1886
+  label: 五疸門
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ed046_jc_007-d10d3
+    span:
+    - body
+    - 1886
+    - 5575
+  label: 腳氣痿痹門
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ed046_jc_007-d10d4
+    span:
+    - body
+    - 5575
+    - 7198
+  label: 自汗盜汗門
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ed046_jc_007-d10d5
+    span:
+    - body
+    - 7198
+    - 9695
+  label: 怔忡健忘動悸門
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ed046_jc_007-d10d6
+    span:
+    - body
+    - 9695
+    - 11291
+  label: 疝氣門
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ed046_jc_007-d10d7
+    span:
+    - body
+    - 11291
+    - 12942
+  label: 積熱門
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ed046_jc_008-d11.h1s1
+    span:
+    - body
+    - 0
+    - 12973
+  label: 卷之八
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3ed046_jc_008-d11d2
+    span:
+    - body
+    - 3
+    - 1510
+  label: 痼冷門
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ed046_jc_008-d11d3
+    span:
+    - body
+    - 1510
+    - 3443
+  label: 諸血門
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ed046_jc_008-d11d4
+    span:
+    - body
+    - 3443
+    - 5665
+  label: 腸澼痔漏脫肛門
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ed046_jc_008-d11d5
+    span:
+    - body
+    - 5665
+    - 9702
+  label: 眼目門
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ed046_jc_008-d11d6
+    span:
+    - body
+    - 9702
+    - 12973
+  label: 耳鼻門
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ed046_jc_009-d12.h1s1
+    span:
+    - body
+    - 0
+    - 12854
+  label: 卷之九
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR3ed046_jc_009-d12d2
+    span:
+    - body
+    - 3
+    - 3497
+  label: 咽喉口齒門
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ed046_jc_009-d12d3
+    span:
+    - body
+    - 3497
+    - 12854
+  label: 癰疽瘡癤門
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ed046_jc_010-d13.h1s1
+    span:
+    - body
+    - 0
+    - 13652
+  label: 卷之十
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR3ed046_jc_010-d13d2
+    span:
+    - body
+    - 3
+    - 2032
+  label: 折傷門
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ed046_jc_010-d13d3
+    span:
+    - body
+    - 2032
+    - 9043
+  label: 婦人門
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ed046_jc_010-d13d4
+    span:
+    - body
+    - 9043
+    - 13652
+  label: 小兒門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ed046_jc_000-d14.h1s1
+    span:
+    - body
+    - 0
+    - 141
+  label: 跋
+  type: section
+  level: 1
+hash: sha256:0b75ff49676e07aeaa5fbc3a538eabd05050ceba3346567e7a2452f5cbc41e05

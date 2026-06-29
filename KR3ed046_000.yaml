@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3ed046/jc/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 跋昔秦人燔經籍所遺惟醫卜種樹書豈意其匪仁之為而亦有仁者存耶抑天佑下民故不絶其生養之具耶不然何有燔不燔之異也殊不知醫藥以濟短折種樹以資食用雖道之小皆民生之不可無者況生生乃天地之大德我皇上至仁之心也吾直仰體之以成是方書而欲宣仁壽之化焉耳若秦人者誠不可為訓而載道紀事之具固無恙也純一道人跋
+  hash: sha256:971bf3f79aa6287bd59f5cf5a12598118abcfaefe2b3e3d906826a70429d903d
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ed046_jc_000-d14.h1s1}
+metadata:
+  title: 醫方選要
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ed046.xml
+hash: sha256:6c6e777f2159604204844f59768b3993d0b3a876b32c58e3a7a32cf6c156db2b
